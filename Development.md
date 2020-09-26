@@ -12,7 +12,7 @@ This was lifted from [my TIL: "Use shell to inspect filesystem of layer"](http:/
 
 ```bash
 # login
-$ cat ACCESS_TOKEN | docker login -u jonasbn --password-stdin
+$ cat DOCKERHUB_ACCESS_TOKEN | docker login -u jonasbn --password-stdin
 
 # Tag 
 $ docker tag jonasbn/ebirah:TAGNAME
@@ -28,7 +28,7 @@ $ docker push jonasbn/ebirah:TAGNAME
 ```bash
 # login
 # REF: https://docs.github.com/en/free-pro-team@latest/packages/getting-started-with-github-container-registry/migrating-to-github-container-registry-for-docker-images
-$ cat ACCESS_TOKEN | docker login ghcr.io -u jonasbn --password-stdin
+$ cat GITHUB_ACCESS_TOKEN | docker login ghcr.io -u jonasbn --password-stdin
 
 # Tag 
 $ docker tag ghcr.io/jonasbn/ebirah:TAGNAME
