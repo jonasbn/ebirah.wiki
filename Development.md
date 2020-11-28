@@ -23,7 +23,9 @@ $ docker push jonasbn/ebirah:TAGNAME
 
 `Latest` is always build automatically from master. Remember to logout between switching repositories.
 
-# Pushing the Docker image to GitHub
+# Pushing the Docker image to GitHub Container Repository
+
+This is currently being attempted automated using GitHub Actions, please see: `.github/workflows/docker-publish.yml`. Perhaps automation can be extended to cover both repositories.
 
 ```bash
 # login
