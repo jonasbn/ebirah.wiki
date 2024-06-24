@@ -3,13 +3,13 @@ The primary notes on development of Ebirah is included in the README. This page 
 # Building the Docker image for DockerHub
 
 ```bash
-docker build -t jonasbn/github-action-spellcheck:latest .
+docker build -t jonasbn/ebirah:latest .
 ```
 
 When building on Apple silicon (M1), this additional parameter `--platform` has to be specified and set to `linux/amd64` for use with GitHub actions etc.
 
 ```bash
-docker build --platform linux/amd64 -t jonasbn/github-action-spellcheck:latest .
+docker build --platform linux/amd64 -t jonasbn/ebirah:latest .
 ```
 
 If not specifying the parameter the architecture will be: `arm64`
@@ -17,7 +17,7 @@ If not specifying the parameter the architecture will be: `arm64`
 You can see the the architecture of your image like so:
 
 ```bash
-docker image inspect jonasbn/github-action-spellcheck:latest |grep -i architecture
+docker image inspect jonasbn/ebirah:latest |grep -i architecture
 ```
 
 REF: [Blog post: "Create docker image on Apple Silicon M1 Mac"](https://lakhan.me/blog/create-docker-image-on-apple-silicon-m1-mac) by Lakhan Samani.
