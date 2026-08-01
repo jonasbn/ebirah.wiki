@@ -25,7 +25,7 @@ REF: [Blog post: "Create docker image on Apple Silicon M1 Mac"](https://lakhan.m
 # Debugging the Docker image
 
 ```bash
-docker run -it --entrypoint /bin/bash ebirah:latest
+docker run -it --entrypoint /bin/bash jonasbn/ebirah:latest
 ```
 
 This was lifted from [my TIL: "Use shell to inspect filesystem of layer"](http://jonasbn.github.io/til/docker/use_shell_for_layer.html)
